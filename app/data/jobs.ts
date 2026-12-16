@@ -6,7 +6,7 @@ export const JOBS: Job[] = [
     subtitle: "SEO & Marketing Platform",
     role: "Frontend Developer",
     company: "W3era Web Technology Pvt. Ltd.",
-    period: "April 2026 – Present",
+    period: "April 2026 – September 2026",
     tech: ["Next.js 15 (App Router)", "React", "SEO"],
     highlights: [
       "Built and maintained core UI using Next.js App Router (v15), improving routing performance and maintainability",

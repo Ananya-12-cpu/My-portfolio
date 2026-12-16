@@ -11,7 +11,7 @@ const FACTS = [
   { label: "Base", value: PROFILE.location, Icon: FaMapMarkerAlt },
   { label: "Email", value: PROFILE.email, Icon: FaEnvelope, href: `mailto:${PROFILE.email}` },
   { label: "LinkedIn", value: "in/ananya-putatunda", Icon: FaLinkedin, href: PROFILE.linkedin },
-  { label: "Current team", value: `${COMPANIES[0].role} · W3era`, Icon: FaBriefcase },
+  { label: "Latest team", value: `${COMPANIES[0].role} · W3era`, Icon: FaBriefcase },
 ];
 
 function AboutPage() {

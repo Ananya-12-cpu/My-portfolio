@@ -68,6 +68,7 @@ export const GARAGE = [
       { name: "Radix UI", level: 85 },
       { name: "Shadcn UI", level: 65 },
       { name: "Bootstrap", level: 85 },
+      { name: "Figma", level: 70 },
     ],
   },
   {
@@ -105,6 +106,24 @@ export const COMPANIES = [
 
 export const TRACKS = [
   {
+    title: "E-commerce",
+    image: "/images/my-ecommerce.jpg",
+    description:
+      "A storefront built with Next.js + Tailwind.",
+    tech: ["Next.js", "Tailwind"],
+    live: "https://my-ecommerce-eood.onrender.com/",
+    github: "https://github.com/Ananya-12-cpu/my-ecommerce.git",
+  },
+  {
+    title: "Analytical dashboard",
+    image: "/images/analytical-dashboard.jpg",
+    description:
+      "A storefront built with Next.js + Tailwind.",
+    tech: ["Next.js", "Tailwind"],
+    live: "https://analytical-dashboard-67cf.onrender.com/",
+    github: "https://github.com/Ananya-12-cpu/my-ecommerce.git",
+  },
+  {
     title: "My Components",
     image: "/images/myComponent.JPG",
     description:
@@ -112,17 +131,9 @@ export const TRACKS = [
     tech: ["Next.js", "Tailwind", "Framer Motion"],
     live: "#",
     github: "https://github.com/Ananya-12-cpu/My-Components",
-    featured: true,
+    featured: false,
   },
-  {
-    title: "E-commerce",
-    image: "/images/my-ecommerce.jpg",
-    description:
-      "A storefront built with Next.js + Tailwind + Framer Motion, with cart state in Redux Toolkit.",
-    tech: ["Next.js", "Tailwind", "Framer Motion", "Redux Toolkit"],
-    live: "#",
-    github: "https://github.com/Ananya-12-cpu/my-ecommerce.git",
-  },
+  
   {
     title: "Rent-RBAC",
     image: "/images/rent.png",
